@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Meow Argentum App",
+      "hasCanvas": false,
+      "bodyTextLen": 302,
+      "bodyTextHash": "a7014b6cf37710ca7415dd8bf17d9b4e4713cf32f9fd610ba262f1d6870f4dde",
+      "bodyTextPrefix": "Meow Argentum APP ARCHIVO EDICIÓN VISTA EFECTOS HERRAMIENTAS AYU",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Meow Argentum App",
+      "hasCanvas": false,
+      "bodyTextLen": 203,
+      "bodyTextHash": "dca88e0c9fd234d9a4b091c1bed6a07b777f58518f1881c71b96bc3684e392aa",
+      "bodyTextPrefix": "Meow Argentum APP MENÚ Estudio en plata CERRAR ESTÉREO IZQ DER 0",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
